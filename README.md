@@ -10,6 +10,10 @@ VGA text console) shows progress. Closing the dashboard or dropping SSH never st
 > are in a zpool or hold the running system, unless you type that drive's serial number (the system disk
 > is never allowed). Read "Safety" below once.
 
+<p align="center">
+<a href="docs/dashboard-80x25-demo-with-failure.png"><img src="docs/dashboard-80x25-demo-with-failure.png" width="408" alt="drive-burnin dashboard on an 80x25 console with one drive marked FAILED while the other three keep running (simulated run, demo serials)"></a>
+</p>
+
 ## 1. Install
 
 On the Linux machine that will hold the drives (Debian 12/13 or similar), as root:
@@ -111,6 +115,12 @@ SMART baseline vs now), `1`-`9` or arrows select a drive, `r` redraw.
 Screenshots in `docs/`: `dashboard-80x25-demo.png` and `dashboard-80x25-demo-with-failure.png` (synthetic 16 TB mid-run,
 made by `tests/make_demo_state.py`), `dashboard-detail-view.png`, `dashboard-log-view.png`, and `live-sim-*.png` (a real simulated run, 4 sparse-file drives). `docs/sample-report-simulated.{txt,md,html}` is a real report
 from a simulated run with one PASS and one FAIL.
+
+<p align="center">
+<a href="docs/dashboard-80x25-demo.png"><img src="docs/dashboard-80x25-demo.png" width="204" alt="drive-burnin dashboard, four drives mid-run (simulated run, demo serials)"></a>
+<a href="docs/dashboard-detail-view.png"><img src="docs/dashboard-detail-view.png" width="204" alt="drive-burnin detail view for one failed drive"></a>
+<a href="docs/live-sim-logview.png"><img src="docs/live-sim-logview.png" width="204" alt="drive-burnin log view for one drive from a simulated run"></a>
+</p>
 
 
 ## 4. Get alerts on your phone
