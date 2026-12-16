@@ -1,0 +1,14 @@
+{"blockdevices": [
+ {"name":"sda","path":"/dev/sda","type":"disk","serial":"ROOTSSD001","model":"Samsung SSD 870","size":500107862016,"rota":false,"rm":false,"pttype":"gpt","fstype":null,"mountpoints":[null],
+  "children":[
+   {"name":"sda1","path":"/dev/sda1","type":"part","fstype":"vfat","mountpoints":["/boot/efi"]},
+   {"name":"sda2","path":"/dev/sda2","type":"part","fstype":"LVM2_member","mountpoints":[null],
+    "children":[{"name":"pve-root","path":"/dev/mapper/pve-root","type":"lvm","fstype":"ext4","mountpoints":["/"]}]}]},
+ {"name":"sdb","path":"/dev/sdb","type":"disk","serial":"NEWDRIVE0001","model":"WUH721816ALE6L4","size":16000900661248,"rota":true,"rm":false,"pttype":null,"fstype":null,"mountpoints":[null]},
+ {"name":"sdc","path":"/dev/sdc","type":"disk","serial":"OLDPOOL0001","model":"WUH721816ALE6L4","size":16000900661248,"rota":true,"rm":false,"pttype":"gpt","fstype":null,"mountpoints":[null],
+  "children":[{"name":"sdc1","path":"/dev/sdc1","type":"part","fstype":"zfs_member","mountpoints":[null]}]},
+ {"name":"sdd","path":"/dev/sdd","type":"disk","serial":"MOUNTED00001","model":"WUH721816ALE6L4","size":16000900661248,"rota":true,"rm":false,"pttype":"gpt","fstype":null,"mountpoints":[null],
+  "children":[{"name":"sdd1","path":"/dev/sdd1","type":"part","fstype":"ext4","mountpoints":["/mnt/data"]}]},
+ {"name":"sde","path":"/dev/sde","type":"disk","serial":"RAWSIG000001","model":"WUH721816ALE6L4","size":16000900661248,"rota":true,"rm":false,"pttype":null,"fstype":"linux_raid_member","mountpoints":[null]},
+ {"name":"loop0","path":"/dev/loop0","type":"loop","size":1000,"rota":false,"mountpoints":[null]}
+]}

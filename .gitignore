@@ -1,0 +1,20 @@
+# Secrets - never commit
+notify.secrets
+*.secrets
+.notify.secrets*
+*.bak
+*.bak*
+*.orig
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Run / state / report output (can contain drive serials)
+run-*/
+runs/
+state/
+reports/
+report/
+*.log

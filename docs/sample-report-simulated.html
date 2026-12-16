@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Drive burn-in report - run-20261204-180406</title><style>body{font-family:sans-serif;margin:2em;max-width:60em}table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.2em .6em;text-align:left}td.n{text-align:right;font-family:monospace}.v{font-weight:bold;padding:.1em .5em;color:#fff;border-radius:3px}</style></head><body>
+<h1>Drive burn-in report - run-20261204-180406</h1><ul>
+<li><b>Host:</b> example-host</li>
+<li><b>Mode:</b> QUICK</li>
+<li><b>Patterns:</b> 0x00</li>
+<li><b>Phases:</b> baseline, short, long, badblocks, final_long</li>
+<li><b>Started:</b> 2026-12-04 18:04:06</li>
+<li><b>Last update:</b> 2026-12-04 18:04:28</li>
+<li><b>Tool:</b> drive-burnin 1.0 (SIMULATED)</li>
+</ul><h2>Summary</h2><table><tr><th>Verdict</th><th>Drive</th></tr>
+<tr><td><span class='v' style='background:#1a7f37'>PASS</span></td><td>SIMDISK1  WUH721816ALE6L4  67.1 MB</td></tr>
+<tr><td><span class='v' style='background:#cf222e'>FAIL</span></td><td>SIMDISK2  WUH721816ALE6L4  67.1 MB</td></tr>
+</table>
+<h2>SIMDISK1  WUH721816ALE6L4  67.1 MB <span class='v' style='background:#1a7f37'>PASS</span></h2>
+<p>Device <code>/tmp/sample-run/disk1.img</code>, resumes 0, max temp 34 &deg;C, badblocks errors (r/w/c) 0/0/0</p>
+<table><tr><th>Phase</th><th>Status</th><th>Duration</th><th>Detail</th></tr>
+<tr><td>baseline</td><td>done</td><td>0s</td><td></td></tr>
+<tr><td>short</td><td>done</td><td>2s</td><td></td></tr>
+<tr><td>long</td><td>done</td><td>6s</td><td></td></tr>
+<tr><td>badblocks</td><td>done</td><td>6s</td><td></td></tr>
+<tr><td>final_long</td><td>done</td><td>6s</td><td></td></tr>
+<tr><td>verdict</td><td>done</td><td>0s</td><td></td></tr>
+</table><table><tr><th>ID</th><th>Attribute</th><th>Baseline</th><th>Final</th><th>Delta</th></tr>
+<tr><td>1</td><td>Raw_Read_Error_Rate</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>5</td><td>Reallocated_Sector_Ct</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>7</td><td>Seek_Error_Rate</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>9</td><td>Power_On_Hours</td><td class='n'>9120</td><td class='n'>9120</td><td class='n'>0</td></tr>
+<tr><td>10</td><td>Spin_Retry_Count</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>194</td><td>Temperature_Celsius</td><td class='n'>34</td><td class='n'>34</td><td class='n'>0</td></tr>
+<tr><td>196</td><td>Reallocated_Event_Count</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>197</td><td>Current_Pending_Sector</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>198</td><td>Offline_Uncorrectable</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>199</td><td>UDMA_CRC_Error_Count</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+</table>
+<h2>SIMDISK2  WUH721816ALE6L4  67.1 MB <span class='v' style='background:#cf222e'>FAIL</span></h2>
+<p>Device <code>/tmp/sample-run/disk2.img</code>, resumes 0, max temp 34 &deg;C, badblocks errors (r/w/c) 0/0/0</p>
+<p><b>Fail reasons</b></p><ul><li>Reallocated_Sector_Ct increased by 4 (allowed 0)</li><li>Current_Pending_Sector increased by 1 (allowed 0)</li><li>1 pending sector(s) remain at the end (allowed 0)</li></ul>
+<table><tr><th>Phase</th><th>Status</th><th>Duration</th><th>Detail</th></tr>
+<tr><td>baseline</td><td>done</td><td>0s</td><td></td></tr>
+<tr><td>short</td><td>done</td><td>2s</td><td></td></tr>
+<tr><td>long</td><td>done</td><td>6s</td><td></td></tr>
+<tr><td>badblocks</td><td>done</td><td>6s</td><td></td></tr>
+<tr><td>final_long</td><td>failed</td><td>2s</td><td>criteria exceeded (see fail reasons)</td></tr>
+<tr><td>verdict</td><td>done</td><td>0s</td><td></td></tr>
+</table><table><tr><th>ID</th><th>Attribute</th><th>Baseline</th><th>Final</th><th>Delta</th></tr>
+<tr><td>1</td><td>Raw_Read_Error_Rate</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr style='background:#ffebe9'><td>5</td><td>Reallocated_Sector_Ct</td><td class='n'>0</td><td class='n'>4</td><td class='n'>4</td></tr>
+<tr><td>7</td><td>Seek_Error_Rate</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>9</td><td>Power_On_Hours</td><td class='n'>9120</td><td class='n'>9121</td><td class='n'>1</td></tr>
+<tr><td>10</td><td>Spin_Retry_Count</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>194</td><td>Temperature_Celsius</td><td class='n'>34</td><td class='n'>34</td><td class='n'>0</td></tr>
+<tr><td>196</td><td>Reallocated_Event_Count</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr style='background:#ffebe9'><td>197</td><td>Current_Pending_Sector</td><td class='n'>0</td><td class='n'>1</td><td class='n'>1</td></tr>
+<tr><td>198</td><td>Offline_Uncorrectable</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+<tr><td>199</td><td>UDMA_CRC_Error_Count</td><td class='n'>0</td><td class='n'>0</td><td class='n'>0</td></tr>
+</table>
+</body></html>
