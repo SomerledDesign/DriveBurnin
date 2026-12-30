@@ -6,6 +6,8 @@ SMART counters with the baseline and prints **PASS / FAIL** per drive. All drive
 each in its own detached background process, and a full-screen console dashboard (made for the 80x25
 VGA text console) shows progress. Closing the dashboard or dropping SSH never stops the tests.
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 > **It erases the drives.** It refuses disks that are mounted, partitioned, carry ZFS/LVM/md signatures,
 > are in a zpool or hold the running system, unless you type that drive's serial number (the system disk
 > is never allowed). Read "Safety" below once.
